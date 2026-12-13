@@ -1,0 +1,7 @@
+Teste de integração AV04 executado com os códigos originais da AV03.
+Importação inicial: 2 registos importados; 0 rejeitados.
+Reimportação: 0 novos registos; duplicidades não adicionadas.
+62P_POSICAO 1: APROVADO (10,02 dentro de 9,90 a 10,10).
+62P_POSICAO 2: REPROVADO (20,15 fora de 19,90 a 20,10).
+Certificado PDF gerado: certificado_703_1208_2026-08-26.pdf; resultado global: REPROVADO.
+Teste do executável Windows: pendente de build em Windows.
