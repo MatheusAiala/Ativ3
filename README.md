@@ -1,2 +1,2 @@
-# Ativudades do projeto
+# Atividades do projeto
 Projeto Aplicado I
